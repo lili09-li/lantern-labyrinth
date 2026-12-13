@@ -1,6 +1,8 @@
 # Lantern Labyrinth
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c5cff)](https://make.fun/bounty/best-maze-game-20261212-1200)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/lili09-li/lantern-labyrinth/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/lili09-li/lantern-labyrinth/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 An original HTML5 maze game built for the [make.fun](https://make.fun/bounty/best-maze-game-20261212-1200)
 "Make the best maze game" bounty. Every labyrinth is generated fresh; guide the
